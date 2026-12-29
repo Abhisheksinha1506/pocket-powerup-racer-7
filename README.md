@@ -8,6 +8,9 @@ Top-down combat racer with eight power-ups. Fifth build: 16 events, 14 circuits 
 
 **Play it:** https://pocket-powerup-racer-7.vercel.app
 
+
+![pocket-powerup-racer-7 Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Car classes and health** — vehicles span Class C through
